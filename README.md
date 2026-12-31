@@ -1,28 +1,27 @@
-# tuoteker-j-botti
 
-Verkkokaupan tuotekerääjä (Web Scraper -> Excel)
+E-commerce Product Scraper (Web Scraping to Excel)
 
-Automaattinen Python-työkalu, joka kerää verkkokaupan tuotteiden nimet, hinnat, saatavuustiedot sekä linkit usealta sivulta ja tallentaa ne siistiin Excel-taulukkoon (.xlsx).
+An automated Python tool that extracts product names, prices, stock availability, and URLs across multiple pages and exports the cleaned data directly into a ready-to-use Excel spreadsheet (.xlsx).
 
-Mitä työkalu tekee?
+Key Features
 
-• Säästää aikaa: Kerää kymmeniä tai satoja tuotteita sekunneissa ilman käsin kopiointia.
-• Siisti lopputulos: Muuttaa hinnat laskettaviksi luvuiksi ja järjestää tiedot valmiiksi Excel-raportiksi.
-• Palvelinystävällinen: Sisältää automaattiset viiveet sivulatausten välillä.
+• Automated Data Collection: Scrapes dozens or hundreds of product listings in seconds.
+• Clean Excel Output: Formats prices as numbers and organizes everything into structured columns.
+• Rate-Limited Requests: Includes polite delays between page requests to avoid overloading target servers.
 
-Käytetyt teknologiat
+Tech Stack
 
 • Python 3
-• Requests & BeautifulSoup4 (verkkosivujen lataus ja datan poiminta)
-• Pandas & OpenPyXL (datan käsittely ja Excel-tiedoston luonti)
+• Requests & BeautifulSoup4 (HTTP requests and HTML parsing)
+• Pandas & OpenPyXL (Data structuring and .xlsx export)
 
-Käyttöönotto
+How to Run
 
-1. Asenna tarvittavat kirjastot:bash
+1. Install dependencies:bash
 pip install requests beautifulsoup4 pandas openpyxl
 Use code with caution.
-2. Aja skripti:bash
+2. Run the script:bash
 python tuotekerääjä.py
 Use code with caution.
-3. Valmis taulukko ilmestyy samaan kansioon nimellä verkkokaupan_tuotteet.xlsx.
-Tarvitsetko räätälöityä tiedonkeruuta tai hintaseurantaa tietylle verkkosivulle? Ota yhteyttä!
+3. The output file verkkokaupan_tuotteet.xlsx will be generated automatically.
+Need a custom web scraper or automated price tracker for a specific website? Feel free to reach out!
